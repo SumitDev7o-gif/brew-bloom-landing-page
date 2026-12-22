@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brew & Bloom is your neighborhood café for carefully brewed coffee, fresh bakes, and slow mornings.">
+  <title>Brew & Bloom Café | Coffee, comfort & community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Brew and Bloom home"><span class="brand-mark" aria-hidden="true">✿</span> brew<span>&</span>bloom</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#story">Our story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Visit us</a></li>
+        <li><a class="nav-cta" href="#menu">Explore menu <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEIGHBORHOOD HAPPY PLACE</p>
+        <h1>Good days<br>start with <em>good coffee.</em></h1>
+        <p class="hero-description">A little corner of calm, crafted coffee, and freshly baked things. Come as you are; stay a little longer.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore our menu <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#story">Get to know us <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span><span>Made with care, served with a smile.</span></div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85" alt="Freshly brewed coffee being poured into a cup">
+        <div class="image-sticker"><span>slow</span><strong>mornings<br>start here</strong><span class="sticker-flower" aria-hidden="true">✿</span></div>
+        <div class="image-caption">FRESHLY BREWED · EVERY DAY</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Our values">
+      <div class="ticker-track"><span>GOOD COFFEE</span><b>✳</b><span>FRESHLY BAKED</span><b>✳</b><span>GOOD COMPANY</span><b>✳</b><span>GOOD COFFEE</span><b>✳</b><span>FRESHLY BAKED</span></div>
+    </section>
+
+    <section class="story section container" id="story">
+      <div class="section-label">01 / A LITTLE ABOUT US</div>
+      <div class="story-grid">
+        <h2>More than coffee.<br><em>A feeling.</em></h2>
+        <div><p class="section-copy">We believe the best moments are often the simplest: a familiar face, a warm cup, and nowhere else you need to be. Brew & Bloom was created to make those moments part of your everyday.</p><a class="text-link" href="#visit">Find your way here <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-label">02 / THE GOOD STUFF</div>
+        <div class="section-heading"><div><h2>Made to make<br><em>your day.</em></h2></div><p>Thoughtful ingredients. Familiar favorites.<br>A few new things to fall for.</p></div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced latte in a clear glass">
+            <div class="card-meta"><span>01 — COFFEE</span><span>FROM ₹140</span></div>
+            <h3>Everyday favorites</h3><p>Espresso, cappuccino, cold brew and more.</p>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Freshly baked artisan bread">
+            <div class="card-meta"><span>02 — BAKERY</span><span>FROM ₹110</span></div>
+            <h3>Fresh from the oven</h3><p>Buttery croissants, cookies and seasonal bakes.</p>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85" alt="Fresh colorful brunch bowl">
+            <div class="card-meta"><span>03 — BRUNCH</span><span>FROM ₹220</span></div>
+            <h3>Brunch & bites</h3><p>Fresh, feel-good plates for any time of day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section container" id="visit">
+      <div class="visit-panel">
+        <div><div class="section-label">03 / COME ON IN</div><h2>Your table<br>is <em>waiting.</em></h2><p>Drop by for your morning coffee, an afternoon catch-up, or a little time to yourself.</p><a class="button button-light" href="mailto:hello@brewandbloom.example">Say hello <span aria-hidden="true">↗</span></a></div>
+        <div class="visit-details"><p><span>FIND US</span><strong>12 Garden Lane<br>Your City, India</strong></p><p><span>OPENING HOURS</span><strong>Mon – Sun<br>8:00 AM – 8:00 PM</strong></p><p><span>FOLLOW ALONG</span><strong><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></strong></p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✿</span> brew<span>&</span>bloom</a><p>Good coffee. Good company. See you soon.</p><small>© <span id="year">2026</span> Brew & Bloom Café. Fictional student project.</small></div></footer>
+</body>
+</html>

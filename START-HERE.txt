@@ -1,0 +1,26 @@
+BREW & BLOOM — START HERE
+
+1. Extract the ZIP file.
+2. Open the extracted folder in Visual Studio Code.
+3. Open index.html in your browser, or use the Live Server extension.
+4. Edit the café name, address, prices, text, and photos to make the project your own.
+5. Read README.md for testing and publishing instructions.
+
+FILES
+- index.html  = page content and sections
+- styles.css  = mobile-first styling, Flexbox, Grid, media queries, focus styles
+- script.js   = mobile navigation interaction and footer year
+- README.md   = project explanation and deployment guide
+
+ASSIGNMENT CHECKLIST
+[ ] Sketch mobile and desktop layout
+[ ] Use Flexbox and CSS Grid
+[ ] Add media queries for 360px–1440px
+[ ] Add visible keyboard focus styles
+[ ] Publish with GitHub Pages or Netlify
+[ ] Submit live page URL and GitHub repository URL
+
+IMPORTANT
+The screenshot mentions a separate starter task kit and an automated check program.
+That ZIP was not included with the screenshot, so this is a complete independent
+example project, not a modification of the instructor's starter files or checker.
